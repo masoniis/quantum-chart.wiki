@@ -3,3 +3,4 @@
 - Make the contact-form work on the backend (send an email to address)
 - Create a Logo
 - Better domain???
+- Implement CSS doodle (https://css-doodle.com/)
