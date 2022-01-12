@@ -1,2 +1,0 @@
-- Add custom scrollbar
-- Make Navbar animate when sticking to page
