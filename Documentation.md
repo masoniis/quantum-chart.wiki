@@ -7,5 +7,5 @@
 ## Libraries:
 In the production of our website we took advantage of includes those of Svelte.
 
-# Materials:
+## Materials:
 Logos were taken from tailwindui which was taken from heroicon
