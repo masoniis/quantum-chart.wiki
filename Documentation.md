@@ -5,7 +5,7 @@
 - Some component templates were used in accordance with our Tailwind Labs Inc, non-exclusive license. (https://tailwindui.com/license)
 
 ## Libraries:
-In the production of our website we took advantage of includes those of Svelte.
+- Svelte libraries of course
 - For hamburger icon: https://www.npmjs.com/package/svelte-hamburgers?ref=madewithsvelte.com
 
 ## Materials:
