@@ -6,6 +6,7 @@
 
 ## Libraries:
 In the production of our website we took advantage of includes those of Svelte.
+- For hamburger icon: https://www.npmjs.com/package/svelte-hamburgers?ref=madewithsvelte.com
 
 ## Materials:
 Logos were taken from tailwindui which was taken from heroicon
