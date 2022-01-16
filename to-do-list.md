@@ -3,3 +3,4 @@
 - Create a Logo
 - Better domain???
 - Implement CSS doodle (https://css-doodle.com/)
+- Make the entire navbar a single grid for cleaner transitions? (including sub-menus)
