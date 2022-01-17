@@ -4,4 +4,4 @@
 - Better domain???
 - Implement CSS doodle (https://css-doodle.com/)
 - Make the entire navbar a single grid for cleaner transitions? (including sub-menus)
-- Make it so the <main> tags are set to position fixed or overflow hidden while the mobile menu is open (I couldn't figure it out)
+- Fix color remaining when mobile menu resized (maybe window bind to width?)
