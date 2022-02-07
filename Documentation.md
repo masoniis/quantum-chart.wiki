@@ -1,6 +1,8 @@
 # Libraries and templates used:
 **Our website is powered by tailwindcss and svelte/sveltekit**
 
+Many of the icons were created by us using Adobe Illustrator
+
 ## Templates:
 - Some component templates were used in accordance with our Tailwind Labs Inc, non-exclusive license. (https://tailwindui.com/license)
 
