@@ -1,5 +1,5 @@
 # Libraries and templates used:
-**Our website is powered by tailwindcss and svelte/sveltekit**
+**Our website is powered by TailwindCSS and Svelte/SvelteKit**
 
 Many of the icons were created by us using Adobe Illustrator
 
@@ -7,8 +7,16 @@ Many of the icons were created by us using Adobe Illustrator
 - Some component templates were used in accordance with our Tailwind Labs Inc, non-exclusive license. (https://tailwindui.com/license)
 
 ## Libraries:
-- Svelte libraries of course
+- Built-in Svelte libraries
 - For hamburger icon: https://www.npmjs.com/package/svelte-hamburgers?ref=madewithsvelte.com
 
 ## Materials:
-Logos were taken from tailwindui which was taken from heroicon
+ - Logos were taken from TailwindUI, which was taken from Heroicons
+
+## Images
+ - Most of the images we use in our website were designed by us. However, we did use stock photos for the about page.
+
+“Handsome Businessman Smiling.” TopPNG, 28 July 2019, toppng.com. Accessed 8 Feb. 2022.
+
+“Man in Suit.” Nappy, nappy.co. Accessed 8 Feb. 2022.
+
