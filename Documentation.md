@@ -16,8 +16,8 @@ Many of the icons were created by us using Adobe Illustrator
 ## Images:
  - Most of the images we use in our website were designed by us. However, we did use stock photos for the about page.
 
-“Handsome Businessman Smiling.” TopPNG, 28 July 2019, toppng.com. Accessed 8 Feb. 2022.
+“Handsome Businessman Smiling.” TopPNG, 28 July 2019, https://toppng.com. Accessed 8 Feb. 2022.
 
-“Man in Suit.” Nappy, nappy.co. Accessed 8 Feb. 2022.
+“Man in Suit.” Nappy, https://nappy.co. Accessed 8 Feb. 2022.
 
 *Heroicons*, https://heroicons.com.
