@@ -1,6 +1,5 @@
 - Make the contact-form work on the backend (send an email to address)
-- Create a Logo
-- Better domain???
 - Implement CSS doodle (https://css-doodle.com/)
 - Make the entire navbar a single grid for cleaner transitions? (including sub-menus)
 - Fix color remaining when mobile menu resized (maybe window bind to width?)
+- https://svelte.dev/repl/easing?version=3.46.4
