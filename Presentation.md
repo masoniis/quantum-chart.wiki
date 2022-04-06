@@ -1,3 +1,5 @@
+Talk about Github stuff, 6000 lines of code nearly 60 different files
+
 Dawson: GitHub page about
 
 Mason: GitHub page technicals
