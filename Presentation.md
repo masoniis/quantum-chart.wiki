@@ -1,6 +1,6 @@
-Dawson: github page about
+Dawson: GitHub page about
 
-Mason: github page technicals
+Mason: GitHub page technicals
 
 Mason: Index page
 
@@ -10,8 +10,8 @@ Mason: Contact
 
 Dawson: About
 
-[While Dawson talk, mason bring up mobile "demo"]
+[While Dawson talk, mason brings up the mobile "demo"]
 
 Dawson: Pricing
 
-[While Dawso talk, mason bring up code]
+[After Dawson talk, mason bring up code]
