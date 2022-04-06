@@ -1,4 +1,4 @@
-Talk about Github stuff, 6000 lines of code nearly 60 different files
+Talk about Github stuff, over 6000 lines of code nearly 60 different files
 
 Dawson: GitHub page about
 
